@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Rampart+One&display=swap');
+img {
+    width: 200px;
+
+}
+body{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: azure;
+    color: #8d1f8d;
+}
+h2{
+   color: #0E21A0;
+   font-family: "Rampart One", sans-serif;
+   font-size: 28px;
+}
+h3{
+   color: #0E21A0;
+   font-family: "Agu Display", serif;
+}
+p1 {font-size: 30px;
+}
+.pets-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cat {
+    width: 30%;
+    background: #FEEBF6;
+}
+.dog {
+    width: 30%;
+    background: #EBD6FB;
+}
+.bird {
+    width: 30%;
+    background: #fcd8cdbd;
+}
